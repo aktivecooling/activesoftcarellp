@@ -21,4 +21,4 @@ export default function ContactForm(){
  {field('type','Inquiry Type',<select className={f} value={v.type} onChange={set('type')}>{TYPES.map(x=><option key={x}>{x}</option>)}</select>)}
  <div className="md:col-span-2">{field('message','Message *',<textarea rows="4" className={f} value={v.message} onChange={set('message')}/>)}</div>
  <div className="md:col-span-2"><button className="btn-red">Send Inquiry</button>
- {done&&<p role="status" className="mt-4 rounded-xl bg-eco/10 p-4 text-eco">Thank you! Demo only: this form is not connected to an email or backend service, so nothing was sent.</p>}</div></form>}
+ {done&&<p role="status" className="mt-4 rounded-xl bg-eco/10 p-4 text-eco">Thank you! We will shortly connect with you.</p>}</div></form>}

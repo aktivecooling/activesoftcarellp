@@ -1,1 +1,0 @@
-import{m as s,j as m}from"./index-D6ZWcJoV.js";import{u as p}from"./Wave-DuFHv3AV.js";function x({children:i,delay:o=0,y:t=28,className:e="",as:n="div"}){const r=p(),a=s[n];return m.jsx(a,{className:e,initial:r?!1:{opacity:0,y:t},whileInView:{opacity:1,y:0},viewport:{once:!0,margin:"-60px"},transition:{duration:.6,delay:o,ease:[.22,1,.36,1]},children:i})}export{x as R};
